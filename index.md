@@ -4,7 +4,7 @@ title: Buenas Prácticas de Mantenimiento de Sistemas de Información
 ---
 
 <div style="background: linear-gradient(90deg, #b91c1c, #15803d); color: #ffffff; text-align: center; padding: 12px 16px; border-radius: 8px; font-weight: 600; margin-bottom: 20px;">
-  🎄 ¡Feliz Navidad! Felices fiestas de parte del equipo de Buenas Prácticas de Mantenimiento y para mi amigo el toro 🎅
+  🎄 ¡Feliz Navidad! Felices fiestas de parte del equipo de Buenas Prácticas de Mantenimiento y para mi amigo el toro🎅
 </div>
 
 Bienvenido al portal técnico sobre **Buenas Prácticas de Mantenimiento**, desarrollado por **Cristian Alfredo Nina Zapana** (APSTI - Puno).
